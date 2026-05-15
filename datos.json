@@ -1,0 +1,179 @@
+{
+  "categorias": [
+    {
+      "nombre": "📚 Materias",
+      "opciones": [
+        {
+          "id": 1,
+          "texto": "¿Cuántas materias tiene la carrera?",
+          "respuesta": "La carrera tiene un total de 31 materias.\n\n Analista programador universitario\n- 17 materias\n\n Licenciado en sistemas de información\n- 14 materias.\n\nPara obtener el título de Licenciado en Sistemas de Información el estudiante deberá aprobar treinta y un (31) asignaturas y cumplir con las exigencias de aprobación de una Prueba de Suficiencia de Inglés. Al finalizar el tercer año los alumnos podrán optar por el título intermedio de Analista Programador Universitario, para lo cual deberán aprobar diecisiete (17) asignaturas y la Prueba de Suficiencia de Inglés."
+        },
+        {
+          "id": 2,
+          "texto": "¿Cuántas materias tiene el título intermedio?",
+          "respuesta": "Para el título intermedio se deben aprobar 17 materias.\n\nAl finalizar el tercer año los alumnos podrán optar por el título intermedio (Pregrado) de Analista Programador Universitario. A tal efecto deberán aprobar diecisiete (17) asignaturas y la Prueba de Suficiencia de Inglés."
+        },
+        {
+          "id": 3,
+          "texto": "¿Qué materias se estudian?",
+          "respuesta": "📚 Distribución de materias por año\n\n1er año\n- 101 Algoritmos y Estructuras de Datos I\n- 102 Álgebra\n- 103 Algoritmos y Estructuras de Datos II\n- 104 Lógica y Matemática Computacional\n- 105 Sistemas y Organizaciones\n\n2do año\n- 201 Paradigmas y Lenguajes\n- 202 Arquitectura y Organización de Computadoras\n- 203 Cálculo Diferencial e Integral\n- 204 Programación Orientada a Objetos\n- 205 Sistemas Operativos\n- 206 Bases de Datos I\n\n3er año ⭐ (Título intermedio)\n- 301 Programación Web\n- 302 Comunicaciones de Datos\n- 303 Ingeniería de Software I\n- 304 Probabilidad y Estadística\n- 305 Programación Avanzada\n- 306 Ingeniería de Software II\n\n4to año\n- 401 Inteligencia Artificial\n- 402 Teoría de la Computación\n- 403 Redes de Datos\n- 404 Ingeniería de Software III\n- 405 Bases de Datos II\n- 406 Métodos Computacionales\n- 407 Análisis de Organizaciones y Procesos\n\n5to año\n- 501 Auditoría y Seguridad Informática\n- 502 Emprendedorismo y Modelos de Negocios\n- 503 Optativa I\n- 504 Introducción a la Ciencia de Datos\n- 505 Aspectos Profesionales y Sociales\n- 506 Optativa II\n- 507 Proyecto Integrador de Carrera\n\n📌 Requisito adicional:\n- Prueba de Suficiencia de Inglés (obligatoria para ambos títulos)."
+        },
+        {
+          "id": 4,
+          "texto": "¿Qué materias de matemáticas incluye?",
+          "respuesta": "Incluye Álgebra, Cálculo Diferencial e Integral, Probabilidad y Estadística.\n\nEstas asignaturas pertenecen al departamento de Matemática, en el área de Ciencias Básicas. Su objetivo es aportar conceptos matemáticos fundamentales para el desarrollo del pensamiento lógico, científico, crítico y de investigación del estudiante."
+        },
+        {
+          "id": 5,
+          "texto": "¿Hay materias optativas?",
+          "respuesta": "Sí, la carrera incluye materias optativas para especializarte.\n\nEn el quinto año del plan se estipulan dos asignaturas, Optativa I y Optativa II. Estas materias se orientarán a la incorporación de temas emergentes de la disciplina posibilitando la actualización permanente de los estudiantes."
+        },
+        {
+          "id": 6,
+          "texto": "¿Qué es el proyecto final?",
+          "respuesta": "Es un trabajo integrador donde aplicás todos los conocimientos adquiridos durante la carrera.\n\nEl 'Proyecto Integrador de Carrera' busca integrar los saberes en un proyecto de I+D+i o profesional para proponer soluciones innovadoras, teniendo en cuenta aspectos de seguridad informática y de calidad del software. Además, los estudiantes de la carrera tienen oportunidades de iniciarse en la investigación desarrollando su proyecto final de carrera en algún grupo de investigación vinculado con la carrera o acceder a becas de investigación de pregrado."
+        }
+      ]
+    },
+    {
+      "nombre": "🎓 Títulos",
+      "opciones": [
+        {
+          "id": 1,
+          "texto": "¿Qué título obtengo al finalizar?",
+          "respuesta": "El título final es Licenciado/a en Sistemas de Información.\n\nEste es considerado el Título Terminal de Grado. Posee una duración de 5 años y el profesional graduado tendrá competencias para especificar, proyectar y desarrollar sistemas de información, así como organizar, dirigir y controlar las áreas informáticas de las organizaciones."
+        },
+        {
+          "id": 2,
+          "texto": "¿Hay título intermedio?",
+          "respuesta": "Sí, podés obtener el título de Analista Programador Universitario al tercer año.\n\nOficialmente se denomina Título Intermedio de Pregrado: Analista Programador/a Universitario/a de Aplicaciones. Este perfil comprende el desarrollo de aplicaciones software seguras y mantenibles, actuando bajo la supervisión de un Licenciado en Sistemas de Información."
+        },
+        {
+          "id": 3,
+          "texto": "¿Cuántos títulos tiene la carrera?",
+          "respuesta": "La carrera ofrece dos títulos: Analista Programador Universitario y Licenciado/a en Sistemas de Información.\n\nEl plan está estructurado en dos ciclos: un primer ciclo de 3 (tres) años que concluye con la obtención del Título Intermedio de Pregrado, y un segundo ciclo de 2 (dos) años adicionales para la obtención del Título de Grado."
+        },
+        {
+          "id": 4,
+          "texto": "¿Qué necesito para el título intermedio?",
+          "respuesta": "Debés aprobar las primeras 17 materias del plan de estudio.\n\nEspecíficamente, al finalizar el tercer año los alumnos podrán optar por el título intermedio. A tal efecto deberán aprobar diecisiete (17) asignaturas y la Prueba de Suficiencia de Inglés."
+        },
+        {
+          "id": 5,
+          "texto": "¿Qué necesito para el título final?",
+          "respuesta": "Debés aprobar todas las materias y completar el proyecto final.\n\nSegún la estructura del plan, para obtener el título de Licenciado en Sistemas de Información el estudiante deberá aprobar treinta y un (31) asignaturas y cumplir con las exigencias de aprobación de una Prueba de Suficiencia de Inglés."
+        }
+      ]
+    },
+    {
+      "nombre": "⏱️ Duración",
+      "opciones": [
+        {
+          "id": 1,
+          "texto": "¿Cuántos años dura la carrera?",
+          "respuesta": "La carrera tiene una duración aproximada de 5 años.\n\nLa Duración de la carrera en años es de 5 años para el título de Licenciado. A su vez, el primer ciclo para obtener el título intermedio de pregrado posee una duración de 3 (tres) años."
+        },
+        {
+          "id": 2,
+          "texto": "Carga horaria total",
+          "respuesta": "La carrera tiene una carga horaria total de aproximadamente 3488 horas.\n\nEl plan detalla que el Total horas reloj para el titulo final de Licenciado en Sistemas de Información: 3.488 hs.."
+        },
+        {
+          "id": 3,
+          "texto": "Carga horaria del título intermedio",
+          "respuesta": "El título intermedio tiene una carga horaria aproximada de 2144 horas.\n\nEl documento indica explícitamente que el Total de horas reloj para el titulo intermedio Analista Programador Universitario es de 2.144 hs.."
+        }
+      ]
+    },
+    {
+      "nombre": "📝 Ingreso",
+      "opciones": [
+        {
+          "id": 1,
+          "texto": "¿Qué necesito para ingresar?",
+          "respuesta": "Necesitás haber finalizado la secundaria.\n\nLos aspirantes deben cumplir los requisitos de la UNNE referidos principalmente a la presentación de la documentación que avale la aprobación del nivel medio, en cumplimiento del artículo 7 de la Ley de Educación Superior."
+        },
+        {
+          "id": 2,
+          "texto": "¿Hay requisitos adicionales?",
+          "respuesta": "No, solo cumplir con los requisitos administrativos de la universidad.\n\nNo se requieren condiciones adicionales más allá de presentar la documentación del nivel medio."
+        },
+        {
+          "id": 3,
+          "texto": "¿Se puede ingresar siendo mayor de 25 años?",
+          "respuesta": "Sí, de puede.\n\nEl plan contempla la inscripción de mayores de 25 años, en cumplimiento de la mencionada ley (Res. N°852/95 CS). En la FaCENA, el procedimiento se establece por Resolución N°776/18 CD."
+        }
+      ]
+    },
+    {
+      "nombre": "🏫 Modalidad",
+      "opciones": [
+        {
+          "id": 1,
+          "texto": "¿Cómo se cursa la carrera?",
+          "respuesta": "La carrera se dicta en modalidad presencial.\n\nSegún la estructura del plan de estudios, la Modalidad de dictado de la oferta académica es enteramente Presencial."
+        }
+      ]
+    },
+    {
+      "nombre": "💼 Salida laboral",
+      "opciones": [
+        {
+          "id": 1,
+          "texto": "¿De qué puedo trabajar?",
+          "respuesta": "Podés trabajar desarrollando software, administrando sistemas o diseñando soluciones informáticas.\n\nEl Licenciado en Sistemas de Información tiene formación para diseñar, implementar y administrar soluciones informáticas en el contexto de las organizaciones. Entre sus alcances está planificar, dirigir, realizar y/o evaluar proyectos de software, certificar métricas de calidad y realizar auditorías de sistemas."
+        },
+        {
+          "id": 2,
+          "texto": "¿Dónde puedo trabajar?",
+          "respuesta": "Podés trabajar en empresas, organismos públicos o de forma independiente.\n\nEl campo profesional es amplio; los graduados pueden desempeñarse prestando servicios para transformar los sistemas en ventajas competitivas para las organizaciones, o bien en el ejercicio de la docencia en el nivel universitario y la participación en actividades de generación y transferencia de conocimientos (I+D)."
+        },
+        {
+          "id": 3,
+          "texto": "¿Puedo trabajar de forma independiente?",
+          "respuesta": "Sí, podés desarrollar proyectos propios o trabajar como freelance.\n\nLa formación profesional del plan le permite generar y participar de emprendimientos empresariales relacionados con el desarrollo y comercialización de software y sistemas informáticos. Además, el plan incluye materias como Emprendedorismo y Modelos de Negocios orientadas a proyectos de base tecnológica."
+        }
+      ]
+    },
+    {
+      "nombre": "🌐 Idiomas",
+      "opciones": [
+        {
+          "id": 1,
+          "texto": "¿Es obligatorio el inglés? ¿Qué idioma hay que saber?",
+          "respuesta": "Sí, se requiere acreditar conocimientos de inglés.\n\nEl plan exige la Aprobación de una Prueba de Suficiencia de Inglés. En esta instancia, el estudiante debe demostrar la comprensión de un texto técnico en inglés."
+        },
+        {
+          "id": 2,
+          "texto": "¿Qué nivel de inglés se necesita?",
+          "respuesta": "Se requiere un nivel intermedio (B2).\n\nSe puede rendir el examen en los turnos de la facultad, o bien presentar un certificado de aprobación de idioma Inglés, equiparable al nivel B2, definido por el Marco Común Europeo de Referencia."
+        },
+        {
+          "id": 3,
+          "texto": "¿Se puede validar con certificado?",
+          "respuesta": "Sí, podés acreditar el nivel mediante certificaciones válidas.\n\nLa resolución indica expresamente que se puede presentar un certificado de aprobación de idioma Inglés, equiparable al nivel B2, cuyo procedimiento será reglamentado por la Comisión de Carrera."
+        }
+      ]
+    },
+    {
+      "nombre": "🧪 Experiencia",
+      "opciones": [
+        {
+          "id": 1,
+          "texto": "¿Hay pasantías?",
+          "respuesta": "Sí, podés realizar pasantías en empresas para adquirir experiencia profesional.\n\nEl documento detalla que los estudiantes de la carrera tienen oportunidades para realizar pasantías en organizaciones y empresas de la región para adquirir experiencia laboral vinculada con su formación profesional."
+        },
+        {
+          "id": 2,
+          "texto": "¿Se puede hacer investigación?",
+          "respuesta": "Sí, podés participar en proyectos de investigación.\n\nEl plan de estudios menciona que los estudiantes tienen la oportunidad de iniciarse en la investigación desarrollando su proyecto final de carrera en algún grupo de investigación o acceder a becas de investigación de pregrado ofrecidas por la Facultad, la Universidad o el CIN."
+        },
+        {
+          "id": 3,
+          "texto": "¿Hay proyectos durante la carrera?",
+          "respuesta": "Sí, a lo largo de la carrera se desarrollan distintos proyectos prácticos.\n\nPor ejemplo, asignaturas como Programación Web buscan que adquieras destrezas a través de una intensa tarea de desarrollo en equipos siguiendo todas las etapas conceptuales de un proyecto de software. Todo esto converge en el quinto año con el Proyecto Integrador de Carrera para resolver problemas del contexto y proponer soluciones innovadoras."
+        }
+      ]
+    }
+  ]
+}
